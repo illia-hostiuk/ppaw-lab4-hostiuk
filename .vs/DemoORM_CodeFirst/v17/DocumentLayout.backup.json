@@ -1,0 +1,318 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\\u0412\u0430\u0436\u043D\u043E\u0435\\\u0420\u0430\u0431.\u0421\u0442\u043E\u043B\\\u041A\u043E\u043B\u0435\u0434\u0436\\\u0427\u041D\u0423\\Ilya_master\\paradigma\\lr4\\DemoORM_CodeFirst\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Lab4_CodeFirst_DB/True/SqlTable/dbo.Users.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3732186D-7BD2-4B5D-B384-0F35D6A63DD7}|Repository_CodeFirst\\Repository_CodeFirst.csproj|e:\\\u0432\u0430\u0436\u043D\u043E\u0435\\\u0440\u0430\u0431.\u0441\u0442\u043E\u043B\\\u043A\u043E\u043B\u0435\u0434\u0436\\\u0447\u043D\u0443\\ilya_master\\paradigma\\lr4\\demoorm_codefirst\\repository_codefirst\\migrations\\configuration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3732186D-7BD2-4B5D-B384-0F35D6A63DD7}|Repository_CodeFirst\\Repository_CodeFirst.csproj|solutionrelative:repository_codefirst\\migrations\\configuration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Lab4_CodeFirst_DB/True/SqlTable/dbo.Roles.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3732186D-7BD2-4B5D-B384-0F35D6A63DD7}|Repository_CodeFirst\\Repository_CodeFirst.csproj|e:\\\u0432\u0430\u0436\u043D\u043E\u0435\\\u0440\u0430\u0431.\u0441\u0442\u043E\u043B\\\u043A\u043E\u043B\u0435\u0434\u0436\\\u0447\u043D\u0443\\ilya_master\\paradigma\\lr4\\demoorm_codefirst\\repository_codefirst\\migrations\\202601161040426_addcontentviewcount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3732186D-7BD2-4B5D-B384-0F35D6A63DD7}|Repository_CodeFirst\\Repository_CodeFirst.csproj|solutionrelative:repository_codefirst\\migrations\\202601161040426_addcontentviewcount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C72F92EB-52AA-4664-A869-075DE1BE3991}|LibrarieModele\\LibrarieModele.csproj|e:\\\u0432\u0430\u0436\u043D\u043E\u0435\\\u0440\u0430\u0431.\u0441\u0442\u043E\u043B\\\u043A\u043E\u043B\u0435\u0434\u0436\\\u0447\u043D\u0443\\ilya_master\\paradigma\\lr4\\demoorm_codefirst\\librariemodele\\models\\content.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C72F92EB-52AA-4664-A869-075DE1BE3991}|LibrarieModele\\LibrarieModele.csproj|solutionrelative:librariemodele\\models\\content.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3732186D-7BD2-4B5D-B384-0F35D6A63DD7}|Repository_CodeFirst\\Repository_CodeFirst.csproj|e:\\\u0432\u0430\u0436\u043D\u043E\u0435\\\u0440\u0430\u0431.\u0441\u0442\u043E\u043B\\\u043A\u043E\u043B\u0435\u0434\u0436\\\u0447\u043D\u0443\\ilya_master\\paradigma\\lr4\\demoorm_codefirst\\repository_codefirst\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3732186D-7BD2-4B5D-B384-0F35D6A63DD7}|Repository_CodeFirst\\Repository_CodeFirst.csproj|solutionrelative:repository_codefirst\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48F5629F-C64F-4F30-A242-631B3AE35543}|Test_CodeFirst\\Test_CodeFirst.csproj|e:\\\u0432\u0430\u0436\u043D\u043E\u0435\\\u0440\u0430\u0431.\u0441\u0442\u043E\u043B\\\u043A\u043E\u043B\u0435\u0434\u0436\\\u0447\u043D\u0443\\ilya_master\\paradigma\\lr4\\demoorm_codefirst\\test_codefirst\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48F5629F-C64F-4F30-A242-631B3AE35543}|Test_CodeFirst\\Test_CodeFirst.csproj|solutionrelative:test_codefirst\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48F5629F-C64F-4F30-A242-631B3AE35543}|Test_CodeFirst\\Test_CodeFirst.csproj|e:\\\u0432\u0430\u0436\u043D\u043E\u0435\\\u0440\u0430\u0431.\u0441\u0442\u043E\u043B\\\u043A\u043E\u043B\u0435\u0434\u0436\\\u0447\u043D\u0443\\ilya_master\\paradigma\\lr4\\demoorm_codefirst\\test_codefirst\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{48F5629F-C64F-4F30-A242-631B3AE35543}|Test_CodeFirst\\Test_CodeFirst.csproj|solutionrelative:test_codefirst\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3732186D-7BD2-4B5D-B384-0F35D6A63DD7}|Repository_CodeFirst\\Repository_CodeFirst.csproj|e:\\\u0432\u0430\u0436\u043D\u043E\u0435\\\u0440\u0430\u0431.\u0441\u0442\u043E\u043B\\\u043A\u043E\u043B\u0435\u0434\u0436\\\u0447\u043D\u0443\\ilya_master\\paradigma\\lr4\\demoorm_codefirst\\repository_codefirst\\migrations\\202601161033062_initialfullmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3732186D-7BD2-4B5D-B384-0F35D6A63DD7}|Repository_CodeFirst\\Repository_CodeFirst.csproj|solutionrelative:repository_codefirst\\migrations\\202601161033062_initialfullmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C72F92EB-52AA-4664-A869-075DE1BE3991}|LibrarieModele\\LibrarieModele.csproj|e:\\\u0432\u0430\u0436\u043D\u043E\u0435\\\u0440\u0430\u0431.\u0441\u0442\u043E\u043B\\\u043A\u043E\u043B\u0435\u0434\u0436\\\u0447\u043D\u0443\\ilya_master\\paradigma\\lr4\\demoorm_codefirst\\librariemodele\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C72F92EB-52AA-4664-A869-075DE1BE3991}|LibrarieModele\\LibrarieModele.csproj|solutionrelative:librariemodele\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C72F92EB-52AA-4664-A869-075DE1BE3991}|LibrarieModele\\LibrarieModele.csproj|e:\\\u0432\u0430\u0436\u043D\u043E\u0435\\\u0440\u0430\u0431.\u0441\u0442\u043E\u043B\\\u043A\u043E\u043B\u0435\u0434\u0436\\\u0447\u043D\u0443\\ilya_master\\paradigma\\lr4\\demoorm_codefirst\\librariemodele\\models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C72F92EB-52AA-4664-A869-075DE1BE3991}|LibrarieModele\\LibrarieModele.csproj|solutionrelative:librariemodele\\models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C72F92EB-52AA-4664-A869-075DE1BE3991}|LibrarieModele\\LibrarieModele.csproj|e:\\\u0432\u0430\u0436\u043D\u043E\u0435\\\u0440\u0430\u0431.\u0441\u0442\u043E\u043B\\\u043A\u043E\u043B\u0435\u0434\u0436\\\u0447\u043D\u0443\\ilya_master\\paradigma\\lr4\\demoorm_codefirst\\librariemodele\\models\\contentview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C72F92EB-52AA-4664-A869-075DE1BE3991}|LibrarieModele\\LibrarieModele.csproj|solutionrelative:librariemodele\\models\\contentview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C72F92EB-52AA-4664-A869-075DE1BE3991}|LibrarieModele\\LibrarieModele.csproj|e:\\\u0432\u0430\u0436\u043D\u043E\u0435\\\u0440\u0430\u0431.\u0441\u0442\u043E\u043B\\\u043A\u043E\u043B\u0435\u0434\u0436\\\u0447\u043D\u0443\\ilya_master\\paradigma\\lr4\\demoorm_codefirst\\librariemodele\\models\\contentrating.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C72F92EB-52AA-4664-A869-075DE1BE3991}|LibrarieModele\\LibrarieModele.csproj|solutionrelative:librariemodele\\models\\contentrating.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C72F92EB-52AA-4664-A869-075DE1BE3991}|LibrarieModele\\LibrarieModele.csproj|e:\\\u0432\u0430\u0436\u043D\u043E\u0435\\\u0440\u0430\u0431.\u0441\u0442\u043E\u043B\\\u043A\u043E\u043B\u0435\u0434\u0436\\\u0447\u043D\u0443\\ilya_master\\paradigma\\lr4\\demoorm_codefirst\\librariemodele\\models\\subscription.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C72F92EB-52AA-4664-A869-075DE1BE3991}|LibrarieModele\\LibrarieModele.csproj|solutionrelative:librariemodele\\models\\subscription.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C72F92EB-52AA-4664-A869-075DE1BE3991}|LibrarieModele\\LibrarieModele.csproj|e:\\\u0432\u0430\u0436\u043D\u043E\u0435\\\u0440\u0430\u0431.\u0441\u0442\u043E\u043B\\\u043A\u043E\u043B\u0435\u0434\u0436\\\u0447\u043D\u0443\\ilya_master\\paradigma\\lr4\\demoorm_codefirst\\librariemodele\\models\\tag.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C72F92EB-52AA-4664-A869-075DE1BE3991}|LibrarieModele\\LibrarieModele.csproj|solutionrelative:librariemodele\\models\\tag.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C72F92EB-52AA-4664-A869-075DE1BE3991}|LibrarieModele\\LibrarieModele.csproj|e:\\\u0432\u0430\u0436\u043D\u043E\u0435\\\u0440\u0430\u0431.\u0441\u0442\u043E\u043B\\\u043A\u043E\u043B\u0435\u0434\u0436\\\u0447\u043D\u0443\\ilya_master\\paradigma\\lr4\\demoorm_codefirst\\librariemodele\\models\\contenttag.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C72F92EB-52AA-4664-A869-075DE1BE3991}|LibrarieModele\\LibrarieModele.csproj|solutionrelative:librariemodele\\models\\contenttag.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C72F92EB-52AA-4664-A869-075DE1BE3991}|LibrarieModele\\LibrarieModele.csproj|e:\\\u0432\u0430\u0436\u043D\u043E\u0435\\\u0440\u0430\u0431.\u0441\u0442\u043E\u043B\\\u043A\u043E\u043B\u0435\u0434\u0436\\\u0447\u043D\u0443\\ilya_master\\paradigma\\lr4\\demoorm_codefirst\\librariemodele\\models\\comment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C72F92EB-52AA-4664-A869-075DE1BE3991}|LibrarieModele\\LibrarieModele.csproj|solutionrelative:librariemodele\\models\\comment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3732186D-7BD2-4B5D-B384-0F35D6A63DD7}|Repository_CodeFirst\\Repository_CodeFirst.csproj|e:\\\u0432\u0430\u0436\u043D\u043E\u0435\\\u0440\u0430\u0431.\u0441\u0442\u043E\u043B\\\u043A\u043E\u043B\u0435\u0434\u0436\\\u0447\u043D\u0443\\ilya_master\\paradigma\\lr4\\demoorm_codefirst\\repository_codefirst\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{3732186D-7BD2-4B5D-B384-0F35D6A63DD7}|Repository_CodeFirst\\Repository_CodeFirst.csproj|solutionrelative:repository_codefirst\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "dbo.Users [Data]",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Lab4_CodeFirst_DB/True/SqlTable/dbo.Users.sql",
+              "ToolTip": "dbo.Users [Data]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-01-16T10:41:42.072Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "dbo.Roles [Data]",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Lab4_CodeFirst_DB/True/SqlTable/dbo.Roles.sql",
+              "ToolTip": "dbo.Roles [Data]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-01-16T10:41:28.098Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "202601161040426_AddContentViewCount.cs",
+              "DocumentMoniker": "E:\\\u0412\u0430\u0436\u043D\u043E\u0435\\\u0420\u0430\u0431.\u0421\u0442\u043E\u043B\\\u041A\u043E\u043B\u0435\u0434\u0436\\\u0427\u041D\u0423\\Ilya_master\\paradigma\\lr4\\DemoORM_CodeFirst\\Repository_CodeFirst\\Migrations\\202601161040426_AddContentViewCount.cs",
+              "RelativeDocumentMoniker": "Repository_CodeFirst\\Migrations\\202601161040426_AddContentViewCount.cs",
+              "ToolTip": "E:\\\u0412\u0430\u0436\u043D\u043E\u0435\\\u0420\u0430\u0431.\u0421\u0442\u043E\u043B\\\u041A\u043E\u043B\u0435\u0434\u0436\\\u0427\u041D\u0423\\Ilya_master\\paradigma\\lr4\\DemoORM_CodeFirst\\Repository_CodeFirst\\Migrations\\202601161040426_AddContentViewCount.cs",
+              "RelativeToolTip": "Repository_CodeFirst\\Migrations\\202601161040426_AddContentViewCount.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T10:40:47.1Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "App.config",
+              "DocumentMoniker": "E:\\\u0412\u0430\u0436\u043D\u043E\u0435\\\u0420\u0430\u0431.\u0421\u0442\u043E\u043B\\\u041A\u043E\u043B\u0435\u0434\u0436\\\u0427\u041D\u0423\\Ilya_master\\paradigma\\lr4\\DemoORM_CodeFirst\\Test_CodeFirst\\App.config",
+              "RelativeDocumentMoniker": "Test_CodeFirst\\App.config",
+              "ToolTip": "E:\\\u0412\u0430\u0436\u043D\u043E\u0435\\\u0420\u0430\u0431.\u0421\u0442\u043E\u043B\\\u041A\u043E\u043B\u0435\u0434\u0436\\\u0427\u041D\u0423\\Ilya_master\\paradigma\\lr4\\DemoORM_CodeFirst\\Test_CodeFirst\\App.config",
+              "RelativeToolTip": "Test_CodeFirst\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-01-16T10:37:32.477Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\\u0412\u0430\u0436\u043D\u043E\u0435\\\u0420\u0430\u0431.\u0421\u0442\u043E\u043B\\\u041A\u043E\u043B\u0435\u0434\u0436\\\u0427\u041D\u0423\\Ilya_master\\paradigma\\lr4\\DemoORM_CodeFirst\\Test_CodeFirst\\Program.cs",
+              "RelativeDocumentMoniker": "Test_CodeFirst\\Program.cs",
+              "ToolTip": "E:\\\u0412\u0430\u0436\u043D\u043E\u0435\\\u0420\u0430\u0431.\u0421\u0442\u043E\u043B\\\u041A\u043E\u043B\u0435\u0434\u0436\\\u0427\u041D\u0423\\Ilya_master\\paradigma\\lr4\\DemoORM_CodeFirst\\Test_CodeFirst\\Program.cs",
+              "RelativeToolTip": "Test_CodeFirst\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T10:36:43.929Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "202601161033062_InitialFullModel.cs",
+              "DocumentMoniker": "E:\\\u0412\u0430\u0436\u043D\u043E\u0435\\\u0420\u0430\u0431.\u0421\u0442\u043E\u043B\\\u041A\u043E\u043B\u0435\u0434\u0436\\\u0427\u041D\u0423\\Ilya_master\\paradigma\\lr4\\DemoORM_CodeFirst\\Repository_CodeFirst\\Migrations\\202601161033062_InitialFullModel.cs",
+              "RelativeDocumentMoniker": "Repository_CodeFirst\\Migrations\\202601161033062_InitialFullModel.cs",
+              "ToolTip": "E:\\\u0412\u0430\u0436\u043D\u043E\u0435\\\u0420\u0430\u0431.\u0421\u0442\u043E\u043B\\\u041A\u043E\u043B\u0435\u0434\u0436\\\u0427\u041D\u0423\\Ilya_master\\paradigma\\lr4\\DemoORM_CodeFirst\\Repository_CodeFirst\\Migrations\\202601161033062_InitialFullModel.cs",
+              "RelativeToolTip": "Repository_CodeFirst\\Migrations\\202601161033062_InitialFullModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T10:33:10.042Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Configuration.cs",
+              "DocumentMoniker": "E:\\\u0412\u0430\u0436\u043D\u043E\u0435\\\u0420\u0430\u0431.\u0421\u0442\u043E\u043B\\\u041A\u043E\u043B\u0435\u0434\u0436\\\u0427\u041D\u0423\\Ilya_master\\paradigma\\lr4\\DemoORM_CodeFirst\\Repository_CodeFirst\\Migrations\\Configuration.cs",
+              "RelativeDocumentMoniker": "Repository_CodeFirst\\Migrations\\Configuration.cs",
+              "ToolTip": "E:\\\u0412\u0430\u0436\u043D\u043E\u0435\\\u0420\u0430\u0431.\u0421\u0442\u043E\u043B\\\u041A\u043E\u043B\u0435\u0434\u0436\\\u0427\u041D\u0423\\Ilya_master\\paradigma\\lr4\\DemoORM_CodeFirst\\Repository_CodeFirst\\Migrations\\Configuration.cs",
+              "RelativeToolTip": "Repository_CodeFirst\\Migrations\\Configuration.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAD0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T10:32:41.994Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ContentView.cs",
+              "DocumentMoniker": "E:\\\u0412\u0430\u0436\u043D\u043E\u0435\\\u0420\u0430\u0431.\u0421\u0442\u043E\u043B\\\u041A\u043E\u043B\u0435\u0434\u0436\\\u0427\u041D\u0423\\Ilya_master\\paradigma\\lr4\\DemoORM_CodeFirst\\LibrarieModele\\Models\\ContentView.cs",
+              "RelativeDocumentMoniker": "LibrarieModele\\Models\\ContentView.cs",
+              "ToolTip": "E:\\\u0412\u0430\u0436\u043D\u043E\u0435\\\u0420\u0430\u0431.\u0421\u0442\u043E\u043B\\\u041A\u043E\u043B\u0435\u0434\u0436\\\u0427\u041D\u0423\\Ilya_master\\paradigma\\lr4\\DemoORM_CodeFirst\\LibrarieModele\\Models\\ContentView.cs",
+              "RelativeToolTip": "LibrarieModele\\Models\\ContentView.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T10:25:12.008Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ContentRating.cs",
+              "DocumentMoniker": "E:\\\u0412\u0430\u0436\u043D\u043E\u0435\\\u0420\u0430\u0431.\u0421\u0442\u043E\u043B\\\u041A\u043E\u043B\u0435\u0434\u0436\\\u0427\u041D\u0423\\Ilya_master\\paradigma\\lr4\\DemoORM_CodeFirst\\LibrarieModele\\Models\\ContentRating.cs",
+              "RelativeDocumentMoniker": "LibrarieModele\\Models\\ContentRating.cs",
+              "ToolTip": "E:\\\u0412\u0430\u0436\u043D\u043E\u0435\\\u0420\u0430\u0431.\u0421\u0442\u043E\u043B\\\u041A\u043E\u043B\u0435\u0434\u0436\\\u0427\u041D\u0423\\Ilya_master\\paradigma\\lr4\\DemoORM_CodeFirst\\LibrarieModele\\Models\\ContentRating.cs",
+              "RelativeToolTip": "LibrarieModele\\Models\\ContentRating.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T10:24:58.408Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Comment.cs",
+              "DocumentMoniker": "E:\\\u0412\u0430\u0436\u043D\u043E\u0435\\\u0420\u0430\u0431.\u0421\u0442\u043E\u043B\\\u041A\u043E\u043B\u0435\u0434\u0436\\\u0427\u041D\u0423\\Ilya_master\\paradigma\\lr4\\DemoORM_CodeFirst\\LibrarieModele\\Models\\Comment.cs",
+              "RelativeDocumentMoniker": "LibrarieModele\\Models\\Comment.cs",
+              "ToolTip": "E:\\\u0412\u0430\u0436\u043D\u043E\u0435\\\u0420\u0430\u0431.\u0421\u0442\u043E\u043B\\\u041A\u043E\u043B\u0435\u0434\u0436\\\u0427\u041D\u0423\\Ilya_master\\paradigma\\lr4\\DemoORM_CodeFirst\\LibrarieModele\\Models\\Comment.cs",
+              "RelativeToolTip": "LibrarieModele\\Models\\Comment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T10:24:37.36Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ContentTag.cs",
+              "DocumentMoniker": "E:\\\u0412\u0430\u0436\u043D\u043E\u0435\\\u0420\u0430\u0431.\u0421\u0442\u043E\u043B\\\u041A\u043E\u043B\u0435\u0434\u0436\\\u0427\u041D\u0423\\Ilya_master\\paradigma\\lr4\\DemoORM_CodeFirst\\LibrarieModele\\Models\\ContentTag.cs",
+              "RelativeDocumentMoniker": "LibrarieModele\\Models\\ContentTag.cs",
+              "ToolTip": "E:\\\u0412\u0430\u0436\u043D\u043E\u0435\\\u0420\u0430\u0431.\u0421\u0442\u043E\u043B\\\u041A\u043E\u043B\u0435\u0434\u0436\\\u0427\u041D\u0423\\Ilya_master\\paradigma\\lr4\\DemoORM_CodeFirst\\LibrarieModele\\Models\\ContentTag.cs",
+              "RelativeToolTip": "LibrarieModele\\Models\\ContentTag.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T10:24:21.208Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Tag.cs",
+              "DocumentMoniker": "E:\\\u0412\u0430\u0436\u043D\u043E\u0435\\\u0420\u0430\u0431.\u0421\u0442\u043E\u043B\\\u041A\u043E\u043B\u0435\u0434\u0436\\\u0427\u041D\u0423\\Ilya_master\\paradigma\\lr4\\DemoORM_CodeFirst\\LibrarieModele\\Models\\Tag.cs",
+              "RelativeDocumentMoniker": "LibrarieModele\\Models\\Tag.cs",
+              "ToolTip": "E:\\\u0412\u0430\u0436\u043D\u043E\u0435\\\u0420\u0430\u0431.\u0421\u0442\u043E\u043B\\\u041A\u043E\u043B\u0435\u0434\u0436\\\u0427\u041D\u0423\\Ilya_master\\paradigma\\lr4\\DemoORM_CodeFirst\\LibrarieModele\\Models\\Tag.cs",
+              "RelativeToolTip": "LibrarieModele\\Models\\Tag.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T10:24:07.409Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Content.cs",
+              "DocumentMoniker": "E:\\\u0412\u0430\u0436\u043D\u043E\u0435\\\u0420\u0430\u0431.\u0421\u0442\u043E\u043B\\\u041A\u043E\u043B\u0435\u0434\u0436\\\u0427\u041D\u0423\\Ilya_master\\paradigma\\lr4\\DemoORM_CodeFirst\\LibrarieModele\\Models\\Content.cs",
+              "RelativeDocumentMoniker": "LibrarieModele\\Models\\Content.cs",
+              "ToolTip": "E:\\\u0412\u0430\u0436\u043D\u043E\u0435\\\u0420\u0430\u0431.\u0421\u0442\u043E\u043B\\\u041A\u043E\u043B\u0435\u0434\u0436\\\u0427\u041D\u0423\\Ilya_master\\paradigma\\lr4\\DemoORM_CodeFirst\\LibrarieModele\\Models\\Content.cs",
+              "RelativeToolTip": "LibrarieModele\\Models\\Content.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T10:23:49.45Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Subscription.cs",
+              "DocumentMoniker": "E:\\\u0412\u0430\u0436\u043D\u043E\u0435\\\u0420\u0430\u0431.\u0421\u0442\u043E\u043B\\\u041A\u043E\u043B\u0435\u0434\u0436\\\u0427\u041D\u0423\\Ilya_master\\paradigma\\lr4\\DemoORM_CodeFirst\\LibrarieModele\\Models\\Subscription.cs",
+              "RelativeDocumentMoniker": "LibrarieModele\\Models\\Subscription.cs",
+              "ToolTip": "E:\\\u0412\u0430\u0436\u043D\u043E\u0435\\\u0420\u0430\u0431.\u0421\u0442\u043E\u043B\\\u041A\u043E\u043B\u0435\u0434\u0436\\\u0427\u041D\u0423\\Ilya_master\\paradigma\\lr4\\DemoORM_CodeFirst\\LibrarieModele\\Models\\Subscription.cs",
+              "RelativeToolTip": "LibrarieModele\\Models\\Subscription.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T10:23:39.251Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "User.cs",
+              "DocumentMoniker": "E:\\\u0412\u0430\u0436\u043D\u043E\u0435\\\u0420\u0430\u0431.\u0421\u0442\u043E\u043B\\\u041A\u043E\u043B\u0435\u0434\u0436\\\u0427\u041D\u0423\\Ilya_master\\paradigma\\lr4\\DemoORM_CodeFirst\\LibrarieModele\\Models\\User.cs",
+              "RelativeDocumentMoniker": "LibrarieModele\\Models\\User.cs",
+              "ToolTip": "E:\\\u0412\u0430\u0436\u043D\u043E\u0435\\\u0420\u0430\u0431.\u0421\u0442\u043E\u043B\\\u041A\u043E\u043B\u0435\u0434\u0436\\\u0427\u041D\u0423\\Ilya_master\\paradigma\\lr4\\DemoORM_CodeFirst\\LibrarieModele\\Models\\User.cs",
+              "RelativeToolTip": "LibrarieModele\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T10:22:53.275Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Role.cs",
+              "DocumentMoniker": "E:\\\u0412\u0430\u0436\u043D\u043E\u0435\\\u0420\u0430\u0431.\u0421\u0442\u043E\u043B\\\u041A\u043E\u043B\u0435\u0434\u0436\\\u0427\u041D\u0423\\Ilya_master\\paradigma\\lr4\\DemoORM_CodeFirst\\LibrarieModele\\Models\\Role.cs",
+              "RelativeDocumentMoniker": "LibrarieModele\\Models\\Role.cs",
+              "ToolTip": "E:\\\u0412\u0430\u0436\u043D\u043E\u0435\\\u0420\u0430\u0431.\u0421\u0442\u043E\u043B\\\u041A\u043E\u043B\u0435\u0434\u0436\\\u0427\u041D\u0423\\Ilya_master\\paradigma\\lr4\\DemoORM_CodeFirst\\LibrarieModele\\Models\\Role.cs",
+              "RelativeToolTip": "LibrarieModele\\Models\\Role.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAwAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T10:22:35.699Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "App.config",
+              "DocumentMoniker": "E:\\\u0412\u0430\u0436\u043D\u043E\u0435\\\u0420\u0430\u0431.\u0421\u0442\u043E\u043B\\\u041A\u043E\u043B\u0435\u0434\u0436\\\u0427\u041D\u0423\\Ilya_master\\paradigma\\lr4\\DemoORM_CodeFirst\\Repository_CodeFirst\\App.config",
+              "RelativeDocumentMoniker": "Repository_CodeFirst\\App.config",
+              "ToolTip": "E:\\\u0412\u0430\u0436\u043D\u043E\u0435\\\u0420\u0430\u0431.\u0421\u0442\u043E\u043B\\\u041A\u043E\u043B\u0435\u0434\u0436\\\u0427\u041D\u0423\\Ilya_master\\paradigma\\lr4\\DemoORM_CodeFirst\\Repository_CodeFirst\\App.config",
+              "RelativeToolTip": "Repository_CodeFirst\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-01-16T10:21:45.297Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "E:\\\u0412\u0430\u0436\u043D\u043E\u0435\\\u0420\u0430\u0431.\u0421\u0442\u043E\u043B\\\u041A\u043E\u043B\u0435\u0434\u0436\\\u0427\u041D\u0423\\Ilya_master\\paradigma\\lr4\\DemoORM_CodeFirst\\Repository_CodeFirst\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Repository_CodeFirst\\Data\\AppDbContext.cs",
+              "ToolTip": "E:\\\u0412\u0430\u0436\u043D\u043E\u0435\\\u0420\u0430\u0431.\u0421\u0442\u043E\u043B\\\u041A\u043E\u043B\u0435\u0434\u0436\\\u0427\u041D\u0423\\Ilya_master\\paradigma\\lr4\\DemoORM_CodeFirst\\Repository_CodeFirst\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Repository_CodeFirst\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADoAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T10:20:05.408Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
